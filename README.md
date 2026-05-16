@@ -6,11 +6,7 @@ This repository is designed so the generated HTML map can be published as a stat
 
 ## Live Map
 
-After deploying with GitHub Pages, add your live site URL here:
-
-```text
-https://YOUR-GITHUB-USERNAME.github.io/YOUR-REPOSITORY-NAME/
-```
+*https://geonet-myanmar.github.io/mu-campus-amenities-map/*
 
 ## Project Features
 
@@ -293,14 +289,8 @@ This project uses OpenStreetMap data through OSMnx. When publishing the map, kee
 
 ## License
 
-Add your preferred license before publishing the repository. Common options include:
-
-- MIT License
-- Apache License 2.0
-- Creative Commons licenses for documentation or map outputs
-
-If you are unsure, the MIT License is a common choice for small open-source code projects.
+*MIT License*
 
 ## Author
 
-Add your name, affiliation, or contact information here.
+*GeoNet Myanmar*
